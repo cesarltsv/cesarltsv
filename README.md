@@ -17,15 +17,15 @@ Senior Fullstack Software Engineer with 7+ years of experience developing, maint
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=angular,nestjs,react,golang,kubernetes,docker,nodejs,postgres,kafka,redis,vitest,jest" />
+    <img src="https://skillicons.dev/icons?i=angular,nestjs,react,go,kubernetes,docker,nodejs,postgres,kafka,redis,vitest,jest" />
   </a>
 </p>
 
 ## 📊 GitHub Stats
 
 <p align="left">
-  <img height="165px" src="https://github-readme-stats.vercel.app/api?username=cesarltsv&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cesarltsv&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=cesarltsv&theme=tokyonight" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=cesarltsv&theme=tokyonight" />
 </p>
 
 ## 🔥 Contribution Streak
