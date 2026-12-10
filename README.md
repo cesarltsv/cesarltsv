@@ -20,22 +20,6 @@ Senior Fullstack Software Engineer with 7+ years of experience developing, maint
     <img src="https://skillicons.dev/icons?i=angular,nestjs,react,go,kubernetes,docker,nodejs,postgres,kafka,redis,vitest,jest" />
   </a>
 </p>
-## 🧰 Languages and Tools
-
-<p align="left">
-  <img width="48" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Angular-Dark.svg" />
-  <img width="48" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NestJS-Dark.svg" />
-  <img width="48" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/React-Dark.svg" />
-  <img width="48" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/GoLang.svg" />
-  <img width="48" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Kubernetes.svg" />
-  <img width="48" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Docker.svg" />
-  <img width="48" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NodeJS-Dark.svg" />
-  <img width="48" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PostgreSQL-Dark.svg" />
-  <img width="48" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Kafka.svg" />
-  <img width="48" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Redis-Dark.svg" />
-  <img width="48" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Vitest-Dark.svg" />
-  <img width="48" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Jest.svg" />
-</p>
 
 ## 📊 GitHub Stats
 
