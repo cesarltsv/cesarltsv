@@ -1,29 +1,40 @@
+
 # 🧙🏾‍♂️ CESAR MARTINS
 
-**`web witchcraft (developer / language / art )`**
+**`web witchcraft (developer / language / art)`**
 
-Senior Fullstack Software Engineer with 7+ years experience developing, maintaining, and deploying web applications in financial services. Skilled in Angular, CI/CD workflows, unit testing, and clean architecture, with additional experience in .NET development. Committed to mentoring developers and continuously improving technical and communication skills.
+Senior Fullstack Software Engineer with 7+ years of experience developing, maintaining, and deploying web applications in financial services. Skilled in Angular, CI/CD workflows, unit testing, and clean architecture, with additional experience in .NET development. Committed to mentoring developers and continuously improving technical and communication skills.
 
 <h3 align="left">Connect with me:</h3>
+
 <p align="left">
-<a href="https://linkedin.com/in/cesarltsv" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="cesarltsv" height="30" width="40" /></a>
+  <a href="https://linkedin.com/in/cesarltsv" target="_blank">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="cesarltsv" height="30" width="40" />
+  </a>
 </p>
 
-## 🧰 Languages and Tools:
+## 🧰 Languages and Tools
+
 <p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=angular,nestjs,react,golang,kubernetes,docker,nodejs,postgres,kafka,redis,vitest,jest" />
   </a>
 </p>
 
-<p
-align="left">
-<img height="170" src="https://
-github-readme-stats.vercel.app/api? username=cesarltsv&show_icons=true&
-theme=tokyonight&count _private=true" />
-<img height="170" src="https://
-github-readme-stats.vercel.app/api/top-langs/? username=herbertcarnaubadesouza&layout=compact&
-theme=tokyonight" />
+## 📊 GitHub Stats
+
+<p align="left">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=cesarltsv&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cesarltsv&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
+## 🔥 Contribution Streak
+
+<p align="left">
+  <img src="https://streak-stats.demolab.com?user=cesarltsv&theme=tokyonight&hide_border=true" />
+</p>
+
+## 📈 Activity Graph
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=cesarltsv&theme=tokyo-night&hide_border=true)](https://github.com/cesarltsv)
 
