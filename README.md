@@ -24,9 +24,9 @@ Senior Fullstack Software Engineer with 7+ years of experience developing, maint
 ## 📊 GitHub Stats
 
 <p align="left">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=cesarltsv&theme=tokyonight" />
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=cesarltsv&theme=tokyonight" />
-  <img height="165" src="https://streak-stats.demolab.com?user=cesarltsv&theme=tokyonight&hide_border=true" />
+  <img height="120" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=cesarltsv&theme=tokyonight" />
+  <img height="120" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=cesarltsv&theme=tokyonight" />
+  <img height="120" src="https://streak-stats.demolab.com?user=cesarltsv&theme=tokyonight&hide_border=true" />
 </p>
 
 ## 📈 Activity Graph
