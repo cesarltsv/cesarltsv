@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Antonio Cezar</h1>
 <h3 align="center">A passionate frontend developer from Brazil</h3>
 
-- 🔭 I’m currently working on **F1rst Tecnologia São Paulo**
-- 🌱 I’m currently learning **C# - Angular 18**
-- 👯 I’m looking to collaborate on **Open Source projects**
-- 💬 Ask me about **Angular and React**
-- 📫 How to reach me **cezarltsv@gmail.com**
+🥸 I’m currently working on **F1rst Tecnologia São Paulo**
+🌱 I’m currently learning **Fullstack development**
+👯 I’m looking to collaborate on **Open Source projects**
+💬 Ask me about **Web developer**
+📫 How to reach me **cezarltsv@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -15,7 +15,7 @@
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=angular,cs,react,golang,kubernetes,docker" />
+    <img src="https://skillicons.dev/icons?i=angular,nestjs,react,golang,kubernetes,docker,nodejs,postgres,kafka,redis,vitest,jest" />
   </a>
 </p>
 
