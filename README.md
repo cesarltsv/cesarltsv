@@ -1,11 +1,8 @@
-<h1 align="center">Hi 👋, I'm Antonio Cezar</h1>
-<h3 align="center">A passionate frontend developer from Brazil</h3>
+# 🧙🏾‍♂️ CESAR MARTINS
 
-🥸 I’m currently working on **F1rst Tecnologia São Paulo**
-🌱 I’m currently learning **Fullstack development**
-👯 I’m looking to collaborate on **Open Source projects**
-💬 Ask me about **Web developer**
-📫 How to reach me **cezarltsv@gmail.com**
+** `web witchcraft (developer / language / art )` **
+
+Senior Fullstack Software Engineer with 7+ years experience developing, maintaining, and deploying web applications in financial services. Skilled in Angular, CI/CD workflows, unit testing, and clean architecture, with additional experience in .NET development. Committed to mentoring developers and continuously improving technical and communication skills.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
