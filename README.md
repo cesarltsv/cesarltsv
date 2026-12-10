@@ -1,6 +1,6 @@
 # 🧙🏾‍♂️ CESAR MARTINS
 
-** `web witchcraft (developer / language / art )` **
+**`web witchcraft (developer / language / art )`**
 
 Senior Fullstack Software Engineer with 7+ years experience developing, maintaining, and deploying web applications in financial services. Skilled in Angular, CI/CD workflows, unit testing, and clean architecture, with additional experience in .NET development. Committed to mentoring developers and continuously improving technical and communication skills.
 
