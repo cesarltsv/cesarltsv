@@ -36,5 +36,5 @@ Senior Fullstack Software Engineer with 7+ years of experience developing, maint
 
 ## 📈 Activity Graph
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=cesarltsv&theme=tokyo-night&hide_border=true)](https://github.com/cesarltsv)
+![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=cesarltsv&theme=tokyo-night&hide_border=true&area=true)
 
